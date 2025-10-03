@@ -1,0 +1,344 @@
+// #include <iostream>
+// using namespace std;
+//
+// //problem1
+// int product(int a, int b) {
+//     return a * b;
+// }
+//
+// int main() {
+//     int num1, num2;
+//
+//     cout << "Assalomu alaykum! Enter two numbers: ";
+//     cin >> num1 >> num2;
+//
+//     int result = product(num1, num2);
+//     cout << "The product is: " << result << '\n';
+//
+//     return 0;
+// }
+
+//problem3
+// #include <cmath>
+//
+// void fun(double radius) {
+//     double circumference = 2 * M_PI * radius;
+//     double area = M_PI * radius * radius;
+//
+//     cout << "Circumference is: " << circumference << endl;
+//     cout << "Area is: " << area << endl;
+// }
+//
+// int main() {
+//     double radius;
+//     cout << "Assalomu alaykum! Enter the radius of the circle: ";
+//     cin >> radius;
+//
+//     fun(radius);
+//     return 0;
+// }
+
+//problem5
+// void swap(int &x, int &y) {
+//     x = x + y;
+//     y = x - y;
+//     x = x - y;
+// }
+//
+// int main() {
+//     int a, b;
+//     cout << "Assalomu alaykum! Enter two integers: ";
+//     cin >> a >> b;
+//
+//     cout << "Before swap: a = " << a << ", b = " << b << '\n';
+//
+//     swap(a, b);
+//
+//     cout << "After swap:  a = " << a << ", b = " << b << '\n';
+//
+//     return 0;
+// }
+//
+
+//problem6
+// int factorial(int n=1) {
+//     int factorial = 1;
+//     for (int i = 1; i <= n; i++) {
+//         factorial *= i;
+//     }
+//     return factorial;
+// }
+//
+// int main() {
+//     int number;
+//
+//     cout <<"Assalomu alaykum! Enter a number: ";
+//
+//     if (cin.peek() == '\n') {
+//         cout << "The factorial is: " << factorial << endl;
+//     } else {
+//         cin >> number;
+//         cout <<" The factorial is: " << factorial(number) << endl;
+//     }
+//
+//     return 0;
+// }
+
+// //problem7
+// int gcd(int a, int b) {
+//     while (b != 0) {
+//         int temp = b;
+//         b = a % b;
+//         a = temp;
+//     }
+//     return a;
+// }
+//
+// int main() {
+//     int a, b;
+//     cout << "Assalomu alaykum! Enter two numbers: ";
+//     cin >> a >> b;
+//
+//     cout << "GCD: " << gcd(a, b) << endl;
+//     return 0;
+// }
+
+//problem8
+// void printMax(int a, int b, int c) {
+//     if (a >= b && a >= c)
+//         cout << "Maximum: " << a << '\n';
+//     else if (b >= a && b >= c)
+//         cout << "Maximum: " << b << '\n';
+//     else
+//         cout << "Maximum: " << c << '\n';
+// }
+//
+// void printMin(int a, int b, int c) {
+//     if (a <= b && a <= c)
+//         cout << "Minimum: " << a << '\n';
+//     else if (b <= a && b <= c)
+//         cout << "Minimum: " << b << '\n';
+//     else
+//         cout << "Minimum: " << c << '\n';
+// }
+//
+// int main() {
+//     int x, y, z;
+//     cout << "Assalomu Alaykum! Enter three numbers: ";
+//     cin >> x >> y >> z;
+//
+//     printMax(x, y, z);
+//     printMin(x, y, z);
+//
+//     return 0;
+// }
+//
+//problem9
+// int sum(int a, int b) {
+//     return a + b;
+// }
+//
+// int subtract(int a, int b) {
+//     return a - b;
+// }
+//
+// int product(int a, int b) {
+//     return a * b;
+// }
+//
+// double division(int a, int b) {
+//     if (b == 0) {
+//         cout << "Error: Division by zero!" << endl;
+//         return 0;
+//     }
+//     return static_cast<double>(a) / b;
+// }
+//
+// int main() {
+//     int x, y;
+//     cout << "Assalomu alaykum! Enter two numbers: ";
+//     cin >> x >> y;
+//
+//     cout << "Sum: " << sum(x, y) << endl;
+//     cout << "Subtract: " << subtract(x, y) << endl;
+//     cout << "Product: " << product(x, y) << endl;
+//     cout << "Division: " << division(x, y) << endl;
+//
+//     return 0;
+// }
+//
+//problem2
+// double acceleration(double v1, double v2, double t) {
+//     if (t == 0) {
+//         cout << "Error: Time cannot be zero!" << endl;
+//         return 0;
+//     }
+//     return (v2 - v1) / t;
+// }
+//
+// int main() {
+//     double v1, v2, t;
+//     cout << "Assalomu alaykum! Enter initial velocity (v1): ";
+//     cin >> v1;
+//     cout << "Enter final velocity (v2): ";
+//     cin >> v2;
+//     cout << "Enter time (t): ";
+//     cin >> t;
+//
+//     cout << "Linear acceleration: " << acceleration(v1, v2, t) << '\n';
+//     return 0;
+// }
+//
+// //problem4
+// void fun(double radius) {
+//     constexpr double PI = 3.14159265358979323846;
+//     double circumference = 2 * PI * radius;
+//     double area = PI * radius * radius;
+//
+//     cout << "Circle Circumference: " << circumference << endl;
+//     cout << "Circle Area: " << area << endl;
+// }
+//
+// void fun(double a, double b) {
+//     double perimeter = 2 * (a + b);
+//     double area = a * b;
+//
+//     cout << "Rectangle Perimeter: " << perimeter << endl;
+//     cout << "Rectangle Area: " << area << endl;
+// }
+//
+// int main() {
+//     double r, a, b;
+//
+//     cout << "Enter radius of circle: ";
+//     cin >> r;
+//
+//     cout << "\nEnter sides of rectangle (a b): ";
+//     cin >> a >> b;
+//     fun(a, b);
+//
+//     return 0;
+// }
+//
+//problem11
+// void displayEven(int number) {
+//     int digits[10], count = 0;
+//
+//     while (number > 0) {
+//         digits[count++] = number % 10;
+//         number /= 10;
+//     }
+//
+//     cout << "Even digits: ";
+//     for (int i = count - 1; i >= 0; i--) {
+//         if (digits[i] % 2 == 0) {
+//             cout << digits[i] << " ";
+//         }
+//     }
+//     cout << endl;
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Assalomu alaykum! Enter an integer: ";
+//     cin >> n;
+//
+//     displayEven(n);
+//
+//     return 0;
+// }
+//problem13
+// int numberOfDaysInFebruary(int year) {
+//     if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0))
+//         return 29;
+//     else
+//         return 28;
+// }
+//
+// int main() {
+//     for (int year = 1985; year <= 1993; year++) {
+//         cout << year << " : " << numberOfDaysInFebruary(year) << endl;
+//     }
+//     return 0;
+// }
+//problem19
+// void displaySortedNumber(double a, double b, double c) {
+//     // Simple swapping to sort
+//     if (a > b) swap(a, b);
+//     if (a > c) swap(a, c);
+//     if (b > c) swap(b, c);
+//
+//     cout << a << " " << b << " " << c << endl;
+// }
+//
+// int main() {
+//     double x, y, z;
+//
+//     cout << "Assalomu alaykum! Enter three numbers: ";
+//     cin >> x >> y >> z;
+//
+//     cout << "Numbers in increasing order: ";
+//     displaySortedNumber(x, y, z);
+//
+//     return 0;
+// }
+
+//problem21
+// #include <ctime>
+// int main() {
+//     time_t now = time(0);
+//     char* dt = ctime(&now);
+//
+//     cout << "Current date and time is " << dt;
+//     return 0;
+// }
+
+//problem16
+// #include <cstdlib>
+// #include <ctime>
+//
+// void printMatrix(int n) {
+//     for (int i = 0; i < n; i++) {
+//         for (int j = 0; j < n; j++)
+//             cout << rand() % 1001 << " ";
+//         cout << endl;
+//     }
+// }
+//
+// int main() {
+//     int n;
+//     cout << "Enter n: ";
+//     cin >> n;
+//
+//     srand(time(0));  // seed random numbers
+//
+//     printMatrix(n);
+//     return 0;
+// }
+
+// //problem17
+// // Checking if number is palindrome
+// bool isPalindrome(int n) {
+//     int reverse = 0, original = n;
+//     while (n > 0) {
+//         reverse = reverse * 10 + n % 10;
+//         n /= 10;
+//     }
+//     return original == reverse;
+// }
+//
+// int main() {
+//     int count = 0, num = 2;
+//
+//     while (count < 50) {
+//         if (num % 2 == 0 && isPalindrome(num)) {
+//             cout << num << " ";
+//             count++;
+//             if (count % 5 == 0) cout << endl;
+//         }
+//         num++;
+//     }
+//
+//     return 0;
+// }
+//
